@@ -1,0 +1,137 @@
+/* Reset básico */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    margin: 0 auto;
+}
+
+/* Corpo da página */
+body {
+    background-color: black;
+    font-family: 'Sora', Arial, sans-serif;
+    color: white;
+}
+
+/* Cabeçalho fixo */
+.header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    background-color: #111;
+    padding: 1rem 2rem;
+    z-index: 99;
+}
+
+/* Navegação */
+.navbar {
+  display: flex;
+  align-items: center;
+  padding: 1rem 2rem;
+  background-color: #111;
+}
+
+/* Agrupamento da logo e links */
+.nav-left {
+  display: flex;
+  align-items: center;
+  gap: 1rem; /* controla o espaço entre logo e links */
+}
+
+/* Logo */
+.icon {
+  height: 40px;
+}
+
+/* Links */
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 1rem; /* menor espaço entre os links */
+  margin: 0;
+  padding: 0;
+}
+
+.nav-links a {
+  color: white;
+  text-decoration: none;
+  font-size: 1rem;
+  transition: color 0.3s ease, border-bottom 0.3s ease;
+}
+
+.nav-links a:hover {
+  color: rgb(228, 138, 236);
+  border-bottom: 2px solid rgb(228, 138, 236);
+}
+
+#menu {
+  padding: 4rem 2rem;
+  background-color: black;
+  margin-top: 80px; /* para compensar o header fixo */
+  border-radius: 8px;
+}
+
+.content p {
+  font-size: 1.1rem;
+  line-height: 1.6;
+  color: #f0f0f0;
+  max-width: 800px;
+  margin: 0 auto;
+  text-align: justify;
+}
+
+/* Seção principal */
+#checklist {
+  background-color: #1a1a1a;
+  padding: 3rem 2rem;
+  border-radius: 8px;
+  max-width: 600px;
+  margin: 6rem auto 4rem auto;
+  color: white;
+  font-family: 'Sora', Arial, sans-serif;
+   scroll-margin-top: 6rem;
+
+}
+
+/* Título centralizado e espaçado */
+.checklist-title {
+  text-align: center;
+  font-size: 2rem;
+  margin-bottom: 3rem;
+  font-weight: bold;
+}
+
+/* Lista sem marcadores */
+.checklist {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+/* Cada item da lista */
+.checklist li {
+  margin-bottom: 1.5rem;
+}
+
+/* Label com checkbox e texto alinhados */
+.checklist label {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  font-size: 1.2rem;
+  cursor: pointer;
+}
+
+/* Caixa de seleção */
+.checklist input[type="checkbox"] {
+  transform: scale(1.3);
+  accent-color: rgb(228, 138, 236);
+  margin: 0;
+}
+
+/* Texto riscado quando marcado */
+.checklist input[type="checkbox"]:checked + span {
+  text-decoration: line-through;
+  color: gray;
+}
